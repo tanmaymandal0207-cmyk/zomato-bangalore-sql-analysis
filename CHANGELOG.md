@@ -6,6 +6,7 @@
 
 - README: LinkedIn link added to the author line (20 Nov 2026).
 - README: back-to-top link above the author line (23 Nov 2026).
+- docs: back-to-README link at the top of data_dictionary and data_quality_log (24 Nov 2026).
 
 ## v1.4 — 26 Nov 2026
 
