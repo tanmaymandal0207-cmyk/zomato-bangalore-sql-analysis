@@ -1,5 +1,7 @@
 # Case study 01 · Popular isn't loved
 
+[← Back to README](../../README.md)
+
 **165 of Bangalore's 1,942 most-voted restaurants are rated below 3.5.** This case study looks at who they are, what they have in common, and where a restaurant-partner team should act first.
 
 <p align="center">
