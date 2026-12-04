@@ -1,5 +1,7 @@
 # Query Review Log
 
+[← Back to README](../README.md)
+
 Every business query in [`sql/04_analysis`](../sql/04_analysis) began as a practice attempt in the BigQuery console. The original attempts are preserved **verbatim** in [`sql/00_source/bigquery_export_analysis_query.sql`](../sql/00_source/bigquery_export_analysis_query.sql); this log records what was changed in review and why.
 
 ## Cross-cutting issue — counting listings instead of restaurants
