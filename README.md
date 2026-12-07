@@ -91,6 +91,7 @@ zomato-bangalore-sql-analysis/
 │   ├── data_dictionary.md          # Raw, cleaned and derived fields
 │   ├── data_quality_log.md         # Column tracker, findings, validation results
 │   ├── query_review_log.md         # Original attempt vs corrected query, per question
+│   ├── glossary.md                 # Grain, cleaning and measure terms
 │   └── zomato_data_quality_tracker.xlsx
 └── assets/banner.svg
 ```
@@ -104,7 +105,7 @@ zomato-bangalore-sql-analysis/
 | **Raw grain** | One row per listing: restaurant × `listed_in_type` (7) × `listed_in_city` (30) |
 | **Analysis grain** | One row per restaurant: `restaurant_id = REGEXP_EXTRACT(url, r'^[^?]+')`, keeping the highest-vote snapshot |
 
-Full field reference: [`docs/data_dictionary.md`](docs/data_dictionary.md)
+Full field reference: [`docs/data_dictionary.md`](docs/data_dictionary.md) · terms (listing vs restaurant grain, chains, supply gaps): [`docs/glossary.md`](docs/glossary.md)
 
 ## Data quality & cleaning
 
