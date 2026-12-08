@@ -80,13 +80,13 @@ zomato-bangalore-sql-analysis/
 ├── CHANGELOG.md            # release and maintenance history
 ├── sql/
 │   ├── 00_source/          # Original BigQuery console scripts, verbatim (audit trail)
-│   ├── 01_profiling/       # 13 column-level profiling scripts (00–12)
+│   ├── 01_profiling/       # 13 column-level profiling scripts (00–12), indexed in its README
 │   ├── 02_cleaning/        # Cleaning preview + CREATE TABLE restaurants_clean
 │   ├── 03_validation/      # Clean-table checks + restaurant-grain reconciliation
 │   └── 04_analysis/        # A01–A26 business questions (restaurant grain)
 ├── case-studies/
 │   └── 01-popular-isnt-loved/  # Business case: popular, low-rated restaurants (SQL C01–C04, results, dashboard)
-├── results/                # Query outputs captured from BigQuery (CSV)
+├── results/                # Query outputs captured from BigQuery (CSV), indexed in its README
 ├── docs/
 │   ├── data_dictionary.md          # Raw, cleaned and derived fields
 │   ├── data_quality_log.md         # Column tracker, findings, validation results
@@ -237,7 +237,7 @@ A01–A09 began as practice attempts; A10–A26 were written directly at restaur
 1. Download `zomato.csv` from [Kaggle](https://www.kaggle.com/datasets/himanshupoddar/zomato-bangalore-restaurants) and load it into BigQuery as `<project>.<dataset>.restaurants`, with every column typed as `STRING`.
 2. Find and replace `zomatoanalytics.Zomato_csv` with your `<project>.<dataset>` in all files under `sql/`.
 3. Run the folders in order: `01_profiling` → `02_cleaning/02_create_restaurants_clean.sql` → `03_validation` → `04_analysis`.
-4. Compare your outputs with [`results/`](results).
+4. Compare your outputs with [`results/`](results) (the [results index](results/README.md) maps each file to its query).
 
 > Tables in the BigQuery sandbox expire after 60 days. Re-run `02_create_restaurants_clean.sql` to rebuild `restaurants_clean`. Each query scans well under 1 GB, within the free monthly tier.
 

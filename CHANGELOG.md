@@ -8,6 +8,7 @@
 - README: back-to-top link above the author line (23 Nov 2026).
 - docs: back-to-README link at the top of data_dictionary and data_quality_log (24 Nov 2026).
 - docs: [glossary](docs/glossary.md) of grain, cleaning and measure terms, linked from the README (7 Dec 2026).
+- READMEs for [`sql/01_profiling`](sql/01_profiling/README.md) (what each profiling script checks and found) and [`results`](results/README.md) (each CSV with its row count, query and business question), linked from the README (8 Dec 2026).
 
 ## v1.4 — 26 Nov 2026
 
